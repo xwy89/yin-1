@@ -1,0 +1,21 @@
+.head {
+  display: flex;
+  align-items: center;
+}
+.head .pic {
+  display: inline-block;
+  width: 5px;
+  height: 32px;
+  background-color: #1890ff;
+  margin-right: 5px;
+}
+.head .txt {
+  font-weight: bolder;
+  font-size: 20px;
+}
+.deleteTip {
+  background: url(../../assets/img/signingManagement/modalDelTip.png) 0 0 no-repeat;
+  width: 66px;
+  height: 66px;
+  margin-right: 10px;
+}

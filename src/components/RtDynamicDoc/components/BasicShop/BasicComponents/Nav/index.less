@@ -1,0 +1,28 @@
+.navWrap {
+    padding-top: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .navItem {
+        flex: 1;
+        text-align: center;
+        .name {
+            display: block;
+            line-height: 1.6;
+        }
+        .icon {
+            display: inline-flex;
+            align-items: center;
+            filter: grayscale(100%);
+            filter: gray;
+            img {
+                width: 100%;
+            }
+        }
+        &.selected {
+            .icon {
+                filter: none;
+            }
+        }
+    }
+}

@@ -1,0 +1,154 @@
+@import '~antd/es/style/variable.less';
+
+html,
+body,
+#root {
+  height: 100%;
+  background: #f0f2f5;
+}
+
+.colorWeak {
+  filter: invert(80%);
+}
+
+.ant-layout {
+  min-height: 100vh;
+}
+.ant-pro-sider.ant-layout-sider.ant-pro-sider-fixed {
+  left: unset;
+}
+
+canvas {
+  display: block;
+}
+
+body {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+@media (max-width: @screen-xs) {
+  .ant-table {
+    width: 100%;
+    overflow-x: auto;
+    &-thead > tr,
+    &-tbody > tr {
+      > th,
+      > td {
+        white-space: pre;
+        > span {
+          display: block;
+        }
+      }
+    }
+  }
+}
+
+// Compatible with IE11
+@media screen and(-ms-high-contrast: active), (-ms-high-contrast: none) {
+  body .ant-design-pro > .ant-layout {
+    min-height: 100vh;
+  }
+}
+
+
+.iconfont {
+  font-size: 14px;
+}
+
+.ant-btn > .iconfont + span,
+.ant-btn > span + .iconfont {
+  margin-left: 8px;
+}
+
+//设定弹窗高度，避免出现外层滚动条
+.ant-modal-body {
+  max-height: calc(80vh - 150px);
+  overflow-y: auto;
+  // &::-webkit-scrollbar {
+  //   width: 6px;
+  //   /*高宽分别对应横竖滚动条的尺寸*/
+  //   height: 1px;
+  // }
+
+  // &::-webkit-scrollbar-thumb {
+  //   // -webkit-box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.2);
+  //   background: #e3e3e6;
+  //   border-radius: 6px;
+  // }
+
+  // &::-webkit-scrollbar-track {
+  //   background: transparent;
+  //   // -webkit-box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.2);
+  //   border-radius: 5px;
+  // }
+}
+
+
+//默认滚动条样式
+&::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+  background: transparent;
+}
+&::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 4px;
+}
+&:hover::-webkit-scrollbar-thumb {
+  background: hsla(0, 0%, 53%, 0.4);
+}
+&:hover::-webkit-scrollbar-track {
+  background: hsla(0, 0%, 53%, 0.1);
+}
+
+//解决挂载房态iframe时边距情况
+//适配房态iframe挂载，将起放在开发页面的最外层上。想不到更好的了，暂时先这么用吧
+.outBox-mount-no-margin{
+  position: absolute;
+  top: -24px;
+  left: -24px;
+  width: calc(100% + 48px);
+}
+
+//  描述列表label靠右
+
+
+// 按钮颜色
+.ant-btn-default, .ant-btn-background-ghost{
+  border-color: #5178ff !important;
+  color: #5178ff !important;
+  background-color: #fff !important;
+}
+.ant-btn-link {
+  color: #5178ff !important;
+}
+.ant-btn-primary{
+  color: #fff;
+  background-color: #5178ff;
+  border-color: #5178ff ;
+  &:hover {
+    color: #fff;
+    background-color: #5178ff;
+    border-color: #5178ff ;
+  }
+  &:focus {
+    color: #fff;
+    background-color: #5178ff;
+    border-color: #5178ff ;
+  }
+}
+ 
+.ant-modal-footer {
+  .ant-btn-primary{
+    color: #fff !important;
+    background-color: #5178ff !important;
+    border-color: #5178ff !important;
+  }
+}
